@@ -1,0 +1,32 @@
+# Секреты и данные — НИКОГДА в репозиторий
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+storage/
+
+# Загруженные анализы — медицинские данные
+uploads/
+labs_raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Локальные настройки инструментов
+.claude/settings.local.json
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
